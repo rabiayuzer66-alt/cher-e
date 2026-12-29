@@ -1,0 +1,12 @@
+{
+  "name": "chery-app",
+  "version": "1.0.0",
+  "description": "CHÉRIE web uygulaması — Node.js + SQLite veritabanı bağlantısı",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}
